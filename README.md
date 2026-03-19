@@ -1,6 +1,6 @@
 # Prerequisites
-###
-- JDK 11
+### hcjhjsdbc ###
+- JDK 77
 - Maven 3 or later
 - MySQL 5.6 or later
 
